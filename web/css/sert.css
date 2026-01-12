@@ -1,0 +1,48 @@
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 35px;
+}
+
+.image-sert {
+    position: absolute;
+    z-index: -1;
+}
+
+.image-sert img {
+    width: 100%;
+    background-repeat: no-repeat;
+}
+
+.gap-people {
+    gap: 650px;
+    padding-top: 230px;
+}
+
+.maintext {
+    position: absolute;
+    top: 600px;
+    left: 24%;
+}
+
+@media print {
+    @page {
+        size: A4 landscape;
+    }
+
+    .buttons {
+        display: none;
+    }
+
+    .gap-people {
+        gap: 320px;
+        padding-top: 100px;
+    }
+
+    .maintext {
+        position: absolute;
+        top: 350px;
+        left: 24%;
+        font-size: 12px;
+    }
+}
